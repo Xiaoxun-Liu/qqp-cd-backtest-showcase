@@ -1,0 +1,72 @@
+{
+  "data_class": "SYNTHETIC_TEST_ONLY",
+  "disclaimer": "Seeded synthetic prices on NYSE session dates. Not market data and not a recommendation.",
+  "symbol": "SYNTH",
+  "sessions": 1761,
+  "seed": 4,
+  "start": "2018-01-02",
+  "end": "2024-12-31",
+  "strategy": "SMA_20_50",
+  "costs": {
+    "initial_cash": 10000.0,
+    "commission_bps": 1.0,
+    "slippage_bps": 5.0
+  },
+  "window": {
+    "start": "2018-03-15",
+    "end": "2024-12-31"
+  },
+  "buy_and_hold": {
+    "code": "BUY_AND_HOLD",
+    "description": "Invest all starting cash at the first open of the comparison window and hold through the last close.",
+    "total_return_pct": 131.738,
+    "cagr_pct": 13.1595,
+    "max_drawdown_pct": -36.4319,
+    "annual_volatility_pct": 19.0785,
+    "sharpe_rf0": 0.7443,
+    "buy_orders": 1,
+    "sell_orders": 0,
+    "completed_round_trips": 0,
+    "closed_win_rate_pct": null,
+    "average_exposure_pct": 100.0,
+    "start_date": "2018-03-15",
+    "end_date": "2024-12-31",
+    "ending_value": 23173.8
+  },
+  "dca": {
+    "code": "DCA",
+    "description": "Split the same starting cash evenly across the calendar months in the window and buy on the first session of each month. No cash is added later.",
+    "total_return_pct": 78.0559,
+    "cagr_pct": 8.8571,
+    "max_drawdown_pct": -15.0894,
+    "annual_volatility_pct": 11.0287,
+    "sharpe_rf0": 0.8256,
+    "buy_orders": 82,
+    "sell_orders": 0,
+    "completed_round_trips": 0,
+    "closed_win_rate_pct": null,
+    "average_exposure_pct": 51.74,
+    "start_date": "2018-03-15",
+    "end_date": "2024-12-31",
+    "ending_value": 17805.59
+  },
+  "sma_crossover": {
+    "code": "SMA_20_50",
+    "description": "Long when SMA(20) is above SMA(50); otherwise flat. The decision uses the completed close and fills at the next open.",
+    "total_return_pct": 39.314,
+    "cagr_pct": 4.9982,
+    "max_drawdown_pct": -48.44,
+    "annual_volatility_pct": 14.7686,
+    "sharpe_rf0": 0.4044,
+    "buy_orders": 21,
+    "sell_orders": 21,
+    "completed_round_trips": 21,
+    "closed_win_rate_pct": 38.1,
+    "average_exposure_pct": 58.09,
+    "start_date": "2018-03-15",
+    "end_date": "2024-12-31",
+    "ending_value": 13931.4,
+    "excess_vs_buy_and_hold_pp": -92.424,
+    "excess_vs_dca_pp": -38.7419
+  }
+}

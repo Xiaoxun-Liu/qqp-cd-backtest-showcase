@@ -1,0 +1,4 @@
+numpy>=1.26
+pandas>=2.0
+exchange_calendars>=4.0
+matplotlib>=3.6
